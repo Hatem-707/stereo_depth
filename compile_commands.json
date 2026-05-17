@@ -1,0 +1,11 @@
+[
+  {
+    "file": "src/kernels.cpp",
+    "arguments": [
+      "/usr/bin/clang++",
+      "src/kernels.cpp",
+      "-I./target/cxxbridge/"
+    ],
+    "directory": "/home/hatem/Development/rust/stereo_depth"
+  }
+]

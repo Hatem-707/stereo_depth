@@ -1,0 +1,15 @@
+[package]
+name = "stereo_depth"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+cxx = {version = "1.0.194", features = ["c++14", "c++17", "c++20"]}
+features = "0.10.0"
+image = { version = "0.25.10", features = ["serde"] }
+ort = { version = "2.0.0-rc.12", features = ["cuda"] }
+rand = "0.10.1"
+rayon = "1.12.0"
+
+[build-dependencies]
+cxx-build = "1.0.194"
